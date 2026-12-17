@@ -136,3 +136,5 @@ Physics-aware modeling for soil moisture, water-balance learning, and hydrologic
 <p align="center">
   <img src="./assets/signature_dark_purple_bold_fixed.svg" width="360" alt="@RaySpaniare" />
 </p>
+
+<!-- Profile links (homepage, ORCID) last verified: 2026-12-17. -->
