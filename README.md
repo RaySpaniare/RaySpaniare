@@ -22,9 +22,9 @@ I am a graduate researcher at the **Institute of Geographic Sciences and Natural
 My work combines **hydrological process knowledge**, **deep learning**, and **Earth observation data** to build models that are accurate, physically constrained, interpretable, and reproducible.
 
 - Dynamic-gated and Mixture-of-Experts models for streamflow simulation
-- Physics-aware deep learning for soil moisture and water-balance modeling
-- Ecohydrological regulation diagnosis with causal and differentiable models
 - GIS, remote sensing, and large-scale geospatial data processing
+- Urban built environment and environmental systems
+- Earth system and climate, sustainability
 
 ## Selected Publications
 1. **Wenrui Yuan**, S. Hu, C. Zhan & Z. Lin. A dynamic-gated Mixture-of-Experts framework improves and interprets daily streamflow simulation. Communications Earth & Environment (2026). https://doi.org/10.1038/s43247-026-03799-z
